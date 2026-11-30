@@ -1,4 +1,4 @@
-# T20 Cricket First-Innings Score Predictor
+# CricForecast: T20 Score & Uncertainty Predictor
 
 An end-to-end machine learning web application that predicts T20 cricket first-innings final scores and 80% prediction intervals from live match state inputs.
 

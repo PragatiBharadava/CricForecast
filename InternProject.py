@@ -187,7 +187,7 @@ def render_sidebar(teams: list[str], cities: list[str]) -> tuple[dict[str, Any],
 
 def main() -> None:
     st.set_page_config(
-        page_title="T20 Cricket Score Predictor",
+        page_title="CricForecast | T20 Score & Uncertainty Predictor",
         page_icon="🏏",
         layout="wide",
     )
@@ -195,7 +195,7 @@ def main() -> None:
     teams: list[str] = metadata["teams"]
     cities: list[str] = metadata["cities"]
 
-    st.title("T20 Cricket First-Innings Score Predictor")
+    st.title("CricForecast: T20 Score & Uncertainty Predictor")
     st.caption(
         f"Trained on {metadata['dataset_rows']:,} ball-by-ball records across "
         f"{metadata['unique_innings_groups']} innings using match-grouped train/test splitting "
